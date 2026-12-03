@@ -1,10 +1,10 @@
 # Free Form Deformation 2D
 
-Deformation 2D d'une courbe de Bezier cubique au sein du boite de boite de controle. Nécessite Armadillo.
+Déformation 2D d'une courbe de Bézier cubique dans la boîte de contrôle. Nécessite Armadillo.
 
 ## Option & Utilisation du Menu
-- Modification du nombre de point de controle de la boite emglobante
-- Ajout de point de controle sur la courbe de Bezier cubique (Meme fonctionnement que pour le TP Courbe)
-- Pour déformer la courbe, selectionner "Selection Pdc box" puis bouger le point voulu
-- Pour modifier la courbe, selectionner "Selection Pdc Bezier" puis bouger ou ajouter un point de controle.
+- Modification du nombre de points de contrôle de la boîte englobante
+- Ajout de points de contrôle sur la courbe de Bézier cubique (Même fonctionnement que pour le TP Courbe)
+- Pour déformer la courbe, sélectionner "Selection Pdc box" puis bouger le point voulu
+- Pour modifier la courbe, sélectionner "Selection Pdc Bezier" puis bouger ou ajouter un point de contrôle.
 
