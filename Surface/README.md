@@ -1,10 +1,10 @@
 # Surface OPENGL
-Realisation de surface de Bezier, Catmull-Rom & B-Spline uniforme bi-cubique et BSpine non uniforme de degrès quelconque. Nécéssite Armadillo.
+Réalisation de surfaces de Bézier, Catmull-Rom & B-Spline uniforme bicubique et B-Spline non uniforme de degré quelconque. Nécessite Armadillo.
 
-# Interraction clavier + menu souris clique centrale.
+# Interaction clavier + menu souris clique central.
 -Affichage des courbes
-- Gestion des points de controles : Mode selection point (Menu) + déplacement fleche directionnelle
-- Gestion du vecteur nodal : Mode selection vecteur Nodal (Inverse de selection point) + deplacement fleche directionnelle
-- Mouvement des points de controles
+- Gestion des points de contrôle : Mode sélection point (Menu) + déplacement flèche directionnelle
+- Gestion du vecteur nodal : Mode sélection vecteur nodal (Inverse de sélection point) + déplacement flèche directionnelle
+- Mouvement des points de contrôle
 - Changement d'ordre
-- Changement d'outil de selection des points de controles : Individuel, ligne vecticale ou horizontale
+- Changement d'outil de sélection des points de contrôle : Individuel, ligne verticale ou horizontale
