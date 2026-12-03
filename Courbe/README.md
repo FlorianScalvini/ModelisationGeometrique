@@ -1,12 +1,12 @@
 # Courbe OpenGL
 
-Courbe de Bezier, Catmull-Rom & uniform Cubique et courbe B-Spline non uniforme de degrès variable. Nécessite Armadillo.
+Courbe de Bézier, Catmull-Rom & uniforme cubique et courbe B-Spline non uniforme de degré variable. Nécessite Armadillo.
 
-# Interraction Clavier
+# Interaction Clavier
 
-- Appuie par d'espace pour augmenter l'ordre de la B-Spline (6 maximum puis retour à 2)
-- Fleche directionnelle pour changer le vecteur nodal : 
-    Fleche ->  Augmenter la valeur
-    Fleche <-  Diminuer la valeur
-    Fleche Up : Changement du noeud du vecteur selectionné
-    Fleche Down :  Changement du noeud du vecteur selectionné
+- Appuie sur la barre d'espace pour augmenter l'ordre de la B-Spline (6 maximum puis retour à 2)
+- Flèche directionnelle pour changer le vecteur nodal : 
+    Flèche ->  Augmenter la valeur
+    Flèche <-  Diminuer la valeur
+    Flèche Up : Changement du nœud du vecteur sélectionné
+    Flèche Down :  Changement du nœud du vecteur sélectionné
