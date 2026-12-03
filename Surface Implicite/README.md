@@ -1,10 +1,10 @@
 # Surface Implicite 
 
-Code en lien avec les surfaces implicite réalisé en C++ - OpenGL
+Code en lien avec les surfaces implicites réalisé en C++ - OpenGL
 
-## Différentes possibilités implémenté
+## Différentes possibilités implémentées
 
-- Choix fonction de potentiel : Wyvill - Nishimura - Murakani 
-- Modification des parametres : Seuil & Rayon d'influence 
+- Choix de fonction de potentiel : Wyvill - Nishimura - Murakani 
+- Modification des paramètres : Seuil & Rayon d'influence 
 - Composition - Union - Intersection - Différence (Par rapport au premier point)
   
